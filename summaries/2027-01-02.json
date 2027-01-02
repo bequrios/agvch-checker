@@ -1,0 +1,123 @@
+{
+    "current_munies": {
+        "_merge": {
+            "both": 2118,
+            "wiki_only": 17,
+            "official_only": 3
+        },
+        "_nameOk": {
+            "true": 1994,
+            "false": 144
+        },
+        "_bfsOk": {
+            "true": 2132,
+            "false": 6
+        },
+        "_bfsIntUnique": false,
+        "_BfsCodeUnique": false,
+        "_bfsIntNonUniqueValues": [
+            40,
+            58,
+            64,
+            731,
+            null,
+            782,
+            939,
+            1021,
+            1331,
+            2196,
+            2250,
+            2275,
+            2701,
+            3291,
+            4021,
+            4251,
+            4451,
+            5112,
+            6177,
+            6266,
+            6289,
+            6630,
+            6634,
+            6644
+        ],
+        "_BfsCodeNonUniqueValues": [
+            40,
+            58,
+            64,
+            null,
+            731,
+            782,
+            939,
+            1021,
+            1331,
+            2196,
+            2250,
+            2275,
+            2701,
+            3291,
+            4021,
+            4251,
+            4451,
+            5112,
+            6177,
+            6266,
+            6289,
+            6630,
+            6634,
+            6644
+        ]
+    },
+    "number_of_lindas_ids_in_wikidata": 7,
+    "number_of_references_to_lindas_ids_in_wikidata": 14,
+    "missing_lindas_versions": [
+        {
+            "HistoricalCode": 16674,
+            "BfsCode": 718,
+            "ValidFrom": "01.01.2027",
+            "Name": "Clairval"
+        },
+        {
+            "HistoricalCode": 16675,
+            "BfsCode": 1069,
+            "ValidFrom": "01.01.2027",
+            "Name": "Weggis"
+        },
+        {
+            "HistoricalCode": 16676,
+            "BfsCode": 5675,
+            "ValidFrom": "01.01.2027",
+            "Name": "Lucens"
+        },
+        {
+            "HistoricalCode": 16677,
+            "BfsCode": 5940,
+            "ValidFrom": "01.01.2027",
+            "Name": "La Vall\u00e9e de Joux"
+        },
+        {
+            "HistoricalCode": 16679,
+            "BfsCode": 5941,
+            "ValidFrom": "01.01.2027",
+            "Name": "Mathod-Susc\u00e9vaz"
+        },
+        {
+            "HistoricalCode": 16678,
+            "BfsCode": 5428,
+            "ValidFrom": "01.01.2027",
+            "Name": "Gimel"
+        },
+        {
+            "HistoricalCode": 16680,
+            "BfsCode": 6078,
+            "ValidFrom": "01.01.2027",
+            "Name": "Unnergoms"
+        },
+        {
+            "HistoricalCode": 16681,
+            "BfsCode": 6297,
+            "ValidFrom": "01.01.2027",
+            "Name": "Visp"
+        }
+    ]
+}
